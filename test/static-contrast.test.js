@@ -22,6 +22,30 @@ const {
   resolvePageBackground,
 } = require('../lib/static-contrast');
 const { hexToRgb, contrastRatio } = require('../lib/color-engine');
+const { detectContrast } = require('../lib/located-audit');
+
+test('button fixes preserve the CSS color token and pass on light, gray and dark surfaces', () => {
+  for (const [fg, bg] of [['#999', '#fff'], ['#999', '#aaa'], ['#444', '#111']]) {
+    const [finding] = detectContrast([
+      { file: 'action.css', selector: 'button', prop: 'background', value: bg, line: 2 },
+      { file: 'action.css', selector: 'button', prop: 'color', value: fg, line: 3 },
+    ], 0);
+    assert.equal(finding.evidence.line, 3);
+    assert.equal(finding.before, `color: ${fg};`);
+    const replacement = finding.after.match(/^color: (#[a-f0-9]{6});$/)[1];
+    assert.ok(finding.fix.includes(replacement));
+    assert.doesNotMatch(finding.fix, /darken further/);
+    assert.ok(contrastRatio(hexToRgb(replacement), hexToRgb(bg)) >= 4.5, `${replacement} on ${bg}`);
+  }
+});
+
+test('suggestAccessibleColor finds a passing direction on every gray background', () => {
+  for (let channel = 0; channel < 256; channel++) {
+    const bg = '#' + channel.toString(16).padStart(2, '0').repeat(3);
+    const color = suggestAccessibleColor('#999999', bg, 4.5);
+    assert.ok(contrastRatio(hexToRgb(color), hexToRgb(bg)) >= 4.5, `${color} on ${bg}`);
+  }
+});
 
 test('analyzeTextContrast flags #fbfbfb on #ffffff as critical (~1.03:1)', () => {
   const decls = [
