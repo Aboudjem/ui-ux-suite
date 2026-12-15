@@ -1,6 +1,6 @@
 {
   "name": "ui-ux-suite",
-  "version": "0.7.3",
+  "version": "0.7.4",
   "description": "Finds the design bugs in your CSS, JSX, HTML and Tailwind. Each one gets its file, line, measured value and exact fix. WCAG 2.2 contrast.",
   "author": {
     "name": "Adam Boudjemaa",

@@ -5,6 +5,12 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.7.4] - 2026-12-16
+
+### Fixed
+
+- Text contrast fixes now use the original CSS color in the diff and choose a replacement that meets the threshold on midtone backgrounds. For example, on `#aaa`, the audit now suggests `#3f3f3f` for `#999`. The previous suggestion, white, reached only 2.32:1.
+
 ## [0.7.3] - 2026-11-17
 
 Pick your agent, install for all your projects, and a shorter README. No change to the audit, the CLI or the MCP tools.
