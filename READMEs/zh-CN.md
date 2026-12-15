@@ -250,7 +250,7 @@ deep 模式会增加实测对比度、axe-core 检查，以及小于 44 x 44 像
 
 | 结论                                                       | 输出它的命令                                        |
 | :--------------------------------------------------------- | :-------------------------------------------------- |
-| 397 个测试通过，0 个失败                                   | `npm test`                                          |
+| 399 个测试通过，0 个失败                                   | `npm test`                                          |
 | 故意做坏的测试应用得 3.7 分（满分 10），有 46 个已定位问题 | `npx ui-ux-suite test/fixtures/planted-ux-problems` |
 | MCP 服务器提供 16 个工具                                   | `node scripts/gen-tool-reference.js --check`        |
 | 仓库包含 14 个技能                                         | `npx skills add Aboudjem/ui-ux-suite --list`        |

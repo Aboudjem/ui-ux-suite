@@ -250,7 +250,7 @@ Cada número de esta página sale de un comando. Ejecútalo y compara.
 
 | Afirmación                                                      | Comando que la imprime                              |
 | :-------------------------------------------------------------- | :-------------------------------------------------- |
-| 397 pruebas pasan, 0 fallan                                     | `npm test`                                          |
+| 399 pruebas pasan, 0 fallan                                     | `npm test`                                          |
 | La app de prueba rota saca 3.7 sobre 10, con 46 hallazgos localizados | `npx ui-ux-suite test/fixtures/planted-ux-problems` |
 | El servidor MCP expone 16 herramientas                          | `node scripts/gen-tool-reference.js --check`        |
 | El repositorio tiene 14 skills                                  | `npx skills add Aboudjem/ui-ux-suite --list`        |

@@ -250,7 +250,7 @@ Chaque nombre de cette page vient d'une commande. Lancez-la et comparez.
 
 | Affirmation                                                       | Commande qui l'affiche                              |
 | :---------------------------------------------------------------- | :-------------------------------------------------- |
-| 397 tests passent, 0 échoue                                       | `npm test`                                          |
+| 399 tests passent, 0 échoue                                       | `npm test`                                          |
 | L'app de test cassée obtient 3.7 sur 10, avec 46 problèmes localisés | `npx ui-ux-suite test/fixtures/planted-ux-problems` |
 | Le serveur MCP expose 16 outils                                   | `node scripts/gen-tool-reference.js --check`        |
 | Le dépôt contient 14 skills                                       | `npx skills add Aboudjem/ui-ux-suite --list`        |
