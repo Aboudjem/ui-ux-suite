@@ -39,6 +39,28 @@ test('button fixes preserve the CSS color token and pass on light, gray and dark
   }
 });
 
+test('a fix keeps !important and points a var() color at its token (review U1)', () => {
+  const [imp] = detectContrast([
+    { file: 'x.css', selector: '.x', prop: 'background', value: '#aaa', line: 1 },
+    { file: 'x.css', selector: '.x', prop: 'color', value: '#999 !important', line: 1 },
+  ], 0);
+  assert.equal(imp.before, 'color: #999 !important;');
+  assert.match(imp.after, /^color: #[a-f0-9]{6} !important;$/);
+  assert.ok(!imp.fix.includes('!important`'), imp.fix);
+
+  const [tok] = detectContrast([
+    { file: 't.css', selector: ':root', prop: '--muted', value: '#999', line: 1 },
+    { file: 't.css', selector: '.t', prop: 'background', value: '#aaa', line: 2 },
+    { file: 't.css', selector: '.t', prop: 'color', value: 'var(--muted)', line: 3 },
+  ], 0);
+  assert.ok(tok, 'var() color on a failing background is flagged');
+  assert.equal(tok.before, 'color: var(--muted);');
+  const m = tok.after.match(/^--muted: (#[a-f0-9]{6});$/);
+  assert.ok(m, tok.after);
+  assert.ok(contrastRatio(hexToRgb(m[1]), hexToRgb('#aaa')) >= 4.5);
+  assert.match(tok.fix, /token `--muted`/);
+});
+
 test('suggestAccessibleColor finds a passing direction on every gray background', () => {
   for (let channel = 0; channel < 256; channel++) {
     const bg = '#' + channel.toString(16).padStart(2, '0').repeat(3);

@@ -251,7 +251,7 @@ Every number on this page comes from a command. Run it and compare.
 
 | Claim | Command that prints it |
 |:--|:--|
-| 399 tests pass, 0 fail | `npm test` |
+| 400 tests pass, 0 fail | `npm test` |
 | The broken test app scores 3.7 out of 10, with 46 located findings | `npx ui-ux-suite test/fixtures/planted-ux-problems` |
 | The MCP server exposes 16 tools | `node scripts/gen-tool-reference.js --check` |
 | The repo holds 14 skills | `npx skills add Aboudjem/ui-ux-suite --list` |

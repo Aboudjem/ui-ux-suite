@@ -250,7 +250,7 @@ deep モードは、実測のコントラスト、axe-core のチェック、44 
 
 | 主張                                                        | それを出力するコマンド                               |
 | :---------------------------------------------------------- | :--------------------------------------------------- |
-| 399 件のテストが成功、失敗 0 件                             | `npm test`                                           |
+| 400 件のテストが成功、失敗 0 件                             | `npm test`                                           |
 | 壊したテスト用アプリは 10 点中 3.7 点、特定済みの指摘は 46 件 | `npx ui-ux-suite test/fixtures/planted-ux-problems`  |
 | MCP サーバーは 16 個のツールを公開                          | `node scripts/gen-tool-reference.js --check`         |
 | リポジトリには 14 のスキル                                  | `npx skills add Aboudjem/ui-ux-suite --list`         |

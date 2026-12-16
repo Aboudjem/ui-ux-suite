@@ -54,7 +54,7 @@ sources under this project's MIT license, and an automated test asserts that no 
 
 ## The regression gate
 
-`npm test` runs 399 tests across 31 test files. They are not smoke tests. The suite walks the
+`npm test` runs 400 tests across 31 test files. They are not smoke tests. The suite walks the
 twelve planted problems in the shipped fixture and asserts that each one still produces a finding
 carrying `evidence.file`, `evidence.line` and a `fix`, so a change that makes the tool vaguer
 fails the build even when it still "detects" the problem.
