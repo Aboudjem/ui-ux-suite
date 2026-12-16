@@ -10,6 +10,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Fixed
 
 - Text contrast fixes now use the original CSS color in the diff and choose a replacement that meets the threshold on midtone backgrounds. For example, on `#aaa`, the audit now suggests `#3f3f3f` for `#999`. The previous suggestion, white, reached only 2.32:1.
+- A suggested fix keeps `!important` when the original declaration had it. When the failing color comes from `var(--token)`, the fix names the token and suggests a new value for it instead of replacing the token use with a literal.
 
 ## [0.7.3] - 2026-11-17
 
