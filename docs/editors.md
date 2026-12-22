@@ -58,7 +58,8 @@ platform you name, and `install.sh <platform> --legacy` keeps the original behav
 symlinking `skills/` straight into that CLI's directory, for machines with no npx.
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/Aboudjem/ui-ux-suite/main/install.sh | bash -s codex
+git clone https://github.com/Aboudjem/ui-ux-suite && cd ui-ux-suite   # read install.sh, then run it
+./install.sh codex
 ./install.sh codex --legacy      # symlink, no npx
 ./install.sh all                 # every platform at once
 ./install.sh codex --update      # refresh

@@ -17,7 +17,7 @@
 #
 # Usage:
 #   ./install.sh <platform> [--legacy] [--update | --uninstall] [--no-mcp] [--global]
-#   curl -fsSL https://raw.githubusercontent.com/Aboudjem/ui-ux-suite/main/install.sh | bash -s <platform>
+#   git clone https://github.com/Aboudjem/ui-ux-suite && cd ui-ux-suite && ./install.sh <platform>
 #
 # Platforms: gemini codex opencode pi vibe vscode copilot trae
 #            openclaw antigravity hermes cline kimi   (or: all)
@@ -72,7 +72,7 @@ ui-ux-suite installer
 
 Usage:
   install.sh <platform> [--legacy] [--update | --uninstall] [--no-mcp] [--global]
-  curl -fsSL https://raw.githubusercontent.com/Aboudjem/ui-ux-suite/main/install.sh | bash -s <platform>
+  git clone https://github.com/Aboudjem/ui-ux-suite && cd ui-ux-suite && ./install.sh <platform>
 
 Platforms:
   ${ALL_IDS[*]}
