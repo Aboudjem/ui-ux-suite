@@ -306,6 +306,7 @@ More questions are answered in [docs/faq.md](docs/faq.md).
 - [docs/editors.md](docs/editors.md), install and MCP config per editor
 - [docs/scoring.md](docs/scoring.md), the 12 weights and how the score is built
 - [docs/science.md](docs/science.md), the WCAG criteria and UX laws behind the findings
+- [Glama listing](https://glama.ai/mcp/servers/Aboudjem/ui-ux-suite), the server's tools and its quality score: [![ui-ux-suite MCP server on Glama](https://glama.ai/mcp/servers/Aboudjem/ui-ux-suite/badges/score.svg)](https://glama.ai/mcp/servers/Aboudjem/ui-ux-suite)
 - [CHANGELOG.md](CHANGELOG.md), [CONTRIBUTING.md](CONTRIBUTING.md), [SECURITY.md](SECURITY.md), [LICENSE](LICENSE)
 
 ---
